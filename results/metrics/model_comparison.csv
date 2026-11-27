@@ -1,0 +1,4 @@
+Model,Precision,Recall,F1 Score,Average Precision
+Logistic Regression,0.9123,0.6842,0.782,0.8226
+Balanced Logistic Regression,0.0542,0.8947,0.1023,0.8139
+Random Forest,0.9836,0.7895,0.8759,0.8736

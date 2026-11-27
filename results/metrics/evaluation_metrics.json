@@ -1,0 +1,15 @@
+{
+    "model": "Random Forest",
+    "classification_threshold": 0.3,
+    "accuracy": 0.999471,
+    "precision": 0.945205,
+    "recall": 0.726316,
+    "f1_score": 0.821429,
+    "average_precision": 0.797767,
+    "confusion_matrix": {
+        "true_negatives": 56647,
+        "false_positives": 4,
+        "false_negatives": 26,
+        "true_positives": 69
+    }
+}
